@@ -1,18 +1,18 @@
 {
-    "version":  "0.8.0",
-    "versionCode":  11,
-    "url":  "https://github.com/TimurNazmutdinov/ShoppingList-android-apk/releases/tag/v0.8.0",
-    "apkUrl":  "https://github.com/TimurNazmutdinov/ShoppingList-android-apk/releases/download/v0.8.0/ShoppingList-0.8.0.apk",
-    "size":  35393788,
+    "version":  "0.8.6",
+    "versionCode":  18,
+    "url":  "https://github.com/TimurNazmutdinov/ShoppingList-android-apk/releases/tag/v0.8.6",
+    "apkUrl":  "https://github.com/TimurNazmutdinov/ShoppingList-android-apk/releases/download/v0.8.6/ShoppingList-0.8.6.apk",
+    "size":  35449425,
     "notes":  {
                   "ru":  [
-                             "Название под значком по языку телефона; подсказки ищут и на других языках, и русскими буквами вместо казахских"
+                             "Новый значок: белый фон, оранжевая сумка с объёмом"
                          ],
                   "kk":  [
-                             "Белгіше астындағы атау телефон тіліне байланысты; ұсыныстар басқа тілдерде де, қазақ әріптерінің орнына орыс әріптерімен де іздейді"
+                             "Жаңа белгіше: ақ фон, көлемді қызғылт сары сөмке"
                          ],
                   "en":  [
-                             "App name under the icon follows the phone language; suggestions also search other languages and accept Russian letters for Kazakh ones"
+                             "New app icon: white background, orange bag with a subtle 3D look"
                          ]
               }
 }
